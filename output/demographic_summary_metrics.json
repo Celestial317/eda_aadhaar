@@ -1,0 +1,14 @@
+{
+  "dataset_name": "Aadhaar Demographic Updates",
+  "total_records": 2071700,
+  "total_updates": 49295187,
+  "date_range_start": "2025-03-01",
+  "date_range_end": "2025-12-29",
+  "states_covered": 44,
+  "districts_covered": 961,
+  "peak_day": "2025-03-01",
+  "peak_day_updates": 11147558,
+  "avg_daily_updates": 518896.7052631579,
+  "outlier_count": 215075,
+  "outlier_percentage": 10.381570690737076
+}

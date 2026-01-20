@@ -1,0 +1,37 @@
+state,outlier_count,max_outlier,threshold
+West Bengal,16905,6701,45.5
+Maharashtra,15813,6231,63.0
+Andhra Pradesh,14290,2179,19.5
+Tamil Nadu,12535,2634,24.5
+Uttar Pradesh,12080,16130,95.5
+Karnataka,11836,2106,17.0
+Gujarat,9500,7099,27.0
+Odisha,8242,2010,19.5
+Telangana,7822,3317,35.5
+Kerala,6529,759,17.0
+Rajasthan,6520,9303,41.5
+Bihar,5926,5924,116.5
+Madhya Pradesh,5574,4529,54.0
+Assam,5514,2752,33.0
+Punjab,4684,7754,24.5
+Haryana,3136,6976,45.5
+Jharkhand,3071,7461,66.5
+Chhattisgarh,2894,16942,92.5
+Uttarakhand,2569,5582,24.5
+Himachal Pradesh,1750,890,11.0
+Jammu and Kashmir,1715,3801,30.5
+Delhi,1009,16094,120.0
+Manipur,827,1759,83.0
+Tripura,630,1869,33.0
+Meghalaya,551,2025,24.5
+Arunachal Pradesh,521,425,14.5
+Goa,450,606,12.0
+Puducherry,371,592,14.5
+Nagaland,355,1153,17.0
+Mizoram,246,1281,16.0
+Sikkim,207,629,13.5
+Chandigarh,200,1896,45.5
+Dadra and Nagar Haveli and Daman and Diu,161,642,13.5
+Andaman and Nicobar Islands,117,219,8.5
+Ladakh,49,433,11.0
+Lakshadweep,12,9,6.0

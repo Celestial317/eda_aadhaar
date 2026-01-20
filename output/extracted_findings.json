@@ -1,0 +1,84 @@
+{
+  "enrolment": {
+    "dataset_info": {
+      "total_records": 1006029,
+      "total_columns": 7,
+      "unique_states": 38,
+      "unique_districts": 964,
+      "unique_pincodes": 19463
+    },
+    "temporal_stats": {
+      "peak_day": "01-07-2025",
+      "peak_count": "616868",
+      "busiest_day": "Tuesday"
+    },
+    "geographic_stats": {},
+    "anomalies": {
+      "age_0_5": {
+        "count": 102013,
+        "percentage": 10.14
+      },
+      "age_5_17": {
+        "count": 135765,
+        "percentage": 13.5
+      },
+      "age_18_greater": {
+        "count": 40225,
+        "percentage": 4.0
+      },
+      "total_enrolments": {
+        "count": 74927,
+        "percentage": 7.45
+      }
+    },
+    "summary": {
+      "total_enrolments": "5435702"
+    }
+  },
+  "demographic": {
+    "dataset_info": {
+      "total_records": 2071700,
+      "total_columns": 6,
+      "unique_states": 44,
+      "unique_districts": 961,
+      "unique_pincodes": 19742
+    },
+    "temporal_stats": {
+      "peak_day": "01-03-2025",
+      "peak_count": "11147558",
+      "busiest_day": "Saturday"
+    },
+    "geographic_stats": {},
+    "anomalies": {
+      "updates": {
+        "count": 215075,
+        "percentage": 10.38
+      }
+    },
+    "summary": {
+      "total_updates": "49295187"
+    }
+  },
+  "biometric": {
+    "dataset_info": {
+      "total_records": 1861108,
+      "total_columns": 6,
+      "unique_states": 39,
+      "unique_districts": 949,
+      "unique_pincodes": 19707
+    },
+    "temporal_stats": {
+      "peak_day": "01-07-2025",
+      "peak_count": "9792552",
+      "busiest_day": "Tuesday"
+    },
+    "geographic_stats": {},
+    "anomalies": {
+      "updates": {
+        "count": 209789,
+        "percentage": 11.27
+      }
+    },
+    "summary": {}
+  }
+}
